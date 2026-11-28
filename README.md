@@ -1,2 +1,2 @@
-# MachoMathLabWeb
+# machomathlabweb
 For education purposes 
